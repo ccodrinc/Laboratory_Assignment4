@@ -1,0 +1,53 @@
+.card {
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.album-footer {
+    background: #f8f9fa;
+    padding: 10px;
+    text-align: center;
+}
+
+.overlay-title {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.55);
+    color: white;
+    padding: 6px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    padding: 10px 15px;
+    font-size: 22px;
+    border-radius: 50%;
+    display: none;
+    z-index: 999;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.back-to-top.show {
+    display: block;
+    opacity: 1;
+    transform: scale(1);
+}
+
+.back-to-top.hide {
+    opacity: 0;
+    transform: scale(0.8);
+}
